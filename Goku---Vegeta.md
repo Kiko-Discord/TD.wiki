@@ -19,17 +19,17 @@ Sa capacité Z IV augmente la force max de base des « Classe : Ki divin ».
 Inflige des dégâts de type Choc à l'ennemi.
 Les effets suivants s'activent :
 * Augmentation de 30% des dégâts infligés par des techniques spéciales pendant 3 secondes.
-* Augmentation de la jauge de substitution de 100% (se déclenche une seule fois).
+* Augmentation de la jauge de substitution de 100% _(se déclenche une seule fois)_.
 * Réduction de 3 secondes de la durée de mise en attente des alliés.
 
 ### Technique unique :
  
 * Tire une carte aléatoire.
-* Régénération de la force de 15% (se déclenche deux fois).
+* Régénération de la force de 15% _(se déclenche deux fois)_.
 * Régénération du Ki de 50.
-* Augmentation de 20% des dégâts infligés (15 secondes).
-* Augmentation de la jauge de substitution de 60% (se déclenche une seule fois).
-* Réduction de 3 secondes de la durée de mise en attente (pendant 15 sec / impossible de cumuler).
+* Augmentation de 20% des dégâts infligés _(15 secondes)_.
+* Augmentation de la jauge de substitution de 60% _(se déclenche une seule fois)_.
+* Réduction de 3 secondes de la durée de mise en attente _(pendant 15 sec / impossible de cumuler)_.
 * Destruction de toutes les cartes d'art unique de l'ennemi.
 
 ## Vegeta Super Saiyan divin SS
@@ -61,17 +61,17 @@ Les effets suivants s'activent :
 Inflige des dégâts de type Choc à l'ennemi.
 Les effets suivants s'activent :
 * Augmentation de 30% des dégâts infligés par des techniques spéciales pendant 3 secondes.
-* Augmentation de la jauge de substitution de 100% (se déclenche une seule fois).
+* Augmentation de la jauge de substitution de 100% _(se déclenche une seule fois)_.
 * Réduction de 3 secondes de la durée de mise en attente des alliés.
 
 ### Technique unique :
  
 * Tire une carte aléatoire.
-* Régénération de la force de 15% (se déclenche deux fois).
+* Régénération de la force de 15% _(se déclenche deux fois)_.
 * Régénération du Ki de 50.
-* Augmentation de 20% des dégâts infligés (15 secondes).
-* Augmentation de la jauge de substitution de 60% (se déclenche une seule fois).
-* Réduction de 3 secondes de la durée de mise en attente (pendant 15 sec / impossible de cumuler).
+* Augmentation de 20% des dégâts infligés _(15 secondes)_.
+* Augmentation de la jauge de substitution de 60% _(se déclenche une seule fois)_.
+* Réduction de 3 secondes de la durée de mise en attente _(pendant 15 sec / impossible de cumuler)_.
 * Destruction de toutes les cartes d'art unique de l'ennemi.
 
 ## Gogeta Super Saiyan Divin SS
