@@ -2,7 +2,7 @@
 ***
 # Goku & Vegeta (Fusion) 
 
-![GVF](https://preview.redd.it/rating-a-ll-unit-every-day-until-weve-rated-them-all-yel-v0-c7mabej737ad1.jpg?width=640&crop=smart&auto=webp&s=e5baf11cb7d1b49eba6102fc6f80654e3b2b4229)= 200*190
+![GVF](https://preview.redd.it/rating-a-ll-unit-every-day-until-weve-rated-them-all-yel-v0-c7mabej737ad1.jpg?width=640&crop=smart&auto=webp&s=e5baf11cb7d1b49eba6102fc6f80654e3b2b4229 =200*180)
 
 ## Son Goku Super Saiyan divin SS
 ### Capacité Z : 
