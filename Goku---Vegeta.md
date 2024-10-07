@@ -1,0 +1,34 @@
+# Goku & Vegeta (Fusion) 
+
+![GVF](https://preview.redd.it/rating-a-ll-unit-every-day-until-weve-rated-them-all-yel-v0-c7mabej737ad1.jpg?width=640&crop=smart&auto=webp&s=e5baf11cb7d1b49eba6102fc6f80654e3b2b4229)
+
+## Son Goku Super Saiyan divin SS
+### Capacité Z : 
+**Sa capacité Z II renforce :**
+* Les « Classe : Guerrier fusionné »
+* Les « Classe : Saiyan » 
+* Les « Épisode : Saga des films »
+
+**Sa capacité Z III renforce :** 
+* Les « Classe : Ki divin » 
+
+Sa capacité Z IV augmente la force max de base des « Classe : Ki divin ».
+
+### Technique spéciale : 
+
+Inflige des dégâts de type Choc à l'ennemi.
+Les effets suivants s'activent :
+* Augmentation de 30% des dégâts infligés par des techniques spéciales pendant 3 secondes.
+* Augmentation de la jauge de substitution de 100% (se déclenche une seule fois).
+* Réduction de 3 secondes de la durée de mise en attente des alliés.
+
+### Technique unique :
+ 
+* Tire une carte aléatoire.
+* Régénération de la force de 15% (se déclenche deux fois).
+* Régénération du Ki de 50.
+* Augmentation de 20% des dégâts infligés (15 secondes).
+* Augmentation de la jauge de substitution de 60% (se déclenche une seule fois).
+* Réduction de 3 secondes de la durée de mise en attente (pendant 15 sec / impossible de cumuler).
+* Destruction de toutes les cartes d'art unique de l'ennemi.
+
