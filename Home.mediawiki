@@ -28,4 +28,4 @@ L'histoire se découpe en plusieurs parties retraçant l'histoire de la saga Dra
 == Système de jeu : ==
 Le jeu est un jeu de combat en un contre un en temps réel qui se joue avec une équipe constituée de 3 combattants. Chaque joueur possède 4 cartes en bas de l'écran représentant chacune des techniques. Il suffit de cliquer dessus pour la déclencher. Les personnages possedent aussi des competences unique et/ou spécialisé ainsi que l' ''Enchainement Dévastateur''.
 
-[[DBL:https://dble.bn-ent.net/fr/dist/img/ogp_ww_20190708.jpg|thumb|Dragon Ball Legends]]
+[[https://dble.bn-ent.net/fr/dist/img/ogp_ww_20190708.jpg|Dragon Ball Legends]]
