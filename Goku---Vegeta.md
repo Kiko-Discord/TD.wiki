@@ -1,11 +1,11 @@
 # Goku & Vegeta (Fusion) 
 
-![GVF](https://preview.redd.it/rating-a-ll-unit-every-day-until-weve-rated-them-all-yel-v0-c7mabej737ad1.jpg?width=640&crop=smart&auto=webp&s=e5baf11cb7d1b49eba6102fc6f80654e3b2b4229)
+<img src="https://preview.redd.it/rating-a-ll-unit-every-day-until-weve-rated-them-all-yel-v0-c7mabej737ad1.jpg?width=640&crop=smart&auto=webp&s=e5baf11cb7d1b49eba6102fc6f80654e3b2b4229" alt="drawing" width="280" height="500"/>
 
 ## Son Goku Super Saiyan divin SS
 ### Capacité Z : 
 **Sa capacité Z II renforce :**
-* Les « Classe : Guerrier fusionné »
+* Les « Classe : Guerrier fusionné » 
 * Les « Classe : Saiyan » 
 * Les « Épisode : Saga des films »
 
@@ -81,6 +81,6 @@ Les effets suivants s'activent :
 | Augmente 50% les dégâts des techniques spéciales pendant 3 secondes. | Augmente de 20% les dégâts pendant 15 secondes. | Régénère la force de 20% et le Ki de 50.|
 |Réduit de 3 secondes la durée de mise en attente des alliés. | Augmente de 3 secondes la durée de mise en attente de tous les ennemis. |Détruit l'ensemble des cartes de l'adversaire.|
 
-![gb](https://i.pinimg.com/originals/a1/d1/e2/a1d1e26b2271ff3ca10235a95372ab63.jpg)
+<img src="https://i.pinimg.com/originals/a1/d1/e2/a1d1e26b2271ff3ca10235a95372ab63.jpg" alt="drawing" width="280" height="500"/>
 
 Source : [Site officiel de Dragon Ball Legends](https://dble.bn-ent.net/news/fr/character/3334/)
