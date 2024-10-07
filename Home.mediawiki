@@ -2,7 +2,7 @@
 
 == Presentation : == 
 Dragon Ball Legends est un jeu vidéo mobile de combat développé et édité par Bandai Namco Games sur iOS et Android, avec un mode en ligne et histoire, sorti le 31 mai 2018.
-Un site web spécialisé a été créé au nom de [[Dragon Ball Legends]].
+Un site web spécialisé a été créé au nom de {{Site Officiel | https://dble.bn-ent.net/fr/}}.
 
 == Mode Histoire ==
 Le mode histoire est un récit orignal basé sur un personnage principal nommé Shallot, un Saiyan venu du passé.
