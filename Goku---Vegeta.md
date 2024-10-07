@@ -32,3 +32,44 @@ Les effets suivants s'activent :
 * Réduction de 3 secondes de la durée de mise en attente (pendant 15 sec / impossible de cumuler).
 * Destruction de toutes les cartes d'art unique de l'ennemi.
 
+## Vegeta Super Saiyan divin SS
+### Capacité Z : 
+**Z1 :**  
+* Augmentation de 22% défense + attaque physique : 
+> « Classe : Guerrier fusionné ».
+
+**Z2 :** 
+* Augmentation de 26% défense + attaque physique de base : 
+> « Classe : Guerrier fusionné »/« Classe : Saiyan »/« Épisode : Saga des films »
+ 
+**Z3 :** 
+* Augmentation de 30% défense + attaque physique de base : 
+> « Classe : Guerrier fusionné »/« Classe : Saiyan »/« Épisode : Saga des films »
+* Augmentation de 15% de la défense d'énergie de base : 
+> « Classe : Ki divin ».
+
+**Z4 :** 
+* Augmentation de 38% défense + attaque physique de base : 
+> « Classe : Guerrier fusionné »/« Classe : Saiyan »/« Épisode : Saga des films »
+* Augmentation de 18% de la défense d'énergie de base : 
+> « Classe : Ki divin » 
+* Augmentation de 10% de la force max de base : 
+> « Classe : Ki divin »
+
+### Technique spéciale : 
+
+Inflige des dégâts de type Choc à l'ennemi.
+Les effets suivants s'activent :
+* Augmentation de 30% des dégâts infligés par des techniques spéciales pendant 3 secondes.
+* Augmentation de la jauge de substitution de 100% (se déclenche une seule fois).
+* Réduction de 3 secondes de la durée de mise en attente des alliés.
+
+### Technique unique :
+ 
+* Tire une carte aléatoire.
+* Régénération de la force de 15% (se déclenche deux fois).
+* Régénération du Ki de 50.
+* Augmentation de 20% des dégâts infligés (15 secondes).
+* Augmentation de la jauge de substitution de 60% (se déclenche une seule fois).
+* Réduction de 3 secondes de la durée de mise en attente (pendant 15 sec / impossible de cumuler).
+* Destruction de toutes les cartes d'art unique de l'ennemi.
