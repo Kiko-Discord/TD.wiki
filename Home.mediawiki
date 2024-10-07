@@ -1,6 +1,6 @@
 = Dragon Ball Legends =
 
-== Presentation : == 
+== Presentation == 
 Dragon Ball Legends est un jeu vidéo mobile de combat développé et édité par Bandai Namco Games sur iOS et Android, avec un mode en ligne et histoire, sorti le 31 mai 2018.
 Un site web spécialisé a été créé au nom de [[Dragon Ball Legends|https://dble.bn-ent.net/fr/]].
 
@@ -25,10 +25,10 @@ Le mode histoire est un récit orignal basé sur un personnage principal nommé 
 * Une situation désespérée ! La Terre tremble ! 
 * Stratagème impitoyable, liens brisés
 
-== Système de jeu : ==
+== Système de jeu ==
 Le jeu est un jeu de combat en un contre un en temps réel qui se joue avec une équipe constituée de 3 combattants. Chaque joueur possède 4 cartes en bas de l'écran représentant chacune des techniques. Il suffit de cliquer dessus pour la déclencher. Les personnages possèdent aussi des compétences uniques et/ou spéciales ainsi que l' ''Enchainement Dévastateur''.
 
-== Les anniversaires :==
+== Les anniversaires ==
 Une fois par an, le jeu fête son anniversaire, donc un ou plusieurs personnages sont ajoutés.
 {| class="wikitable" style="margin:auto"
 |+ Anniversaire
@@ -38,11 +38,11 @@ Une fois par an, le jeu fête son anniversaire, donc un ou plusieurs personnages
 | Goku Blue/Vegeto Blue ||  Vegeto Blue/Zamasu fusionné/Goku Super Saiyan 4/Trunks Super Saiyan Furieux '''(Legends Limited)''' || Gogeta Super Saiyan 4 '''(Legends Limited)'''/Gohan Super Saiyan 2 '''(Legends Limited)''' || Goku Ultra Instinct '''(Legends Limited)''' || Goku et Freezer '''(Legends Limited)''' || Super Saiyan divin SS Son Goku & Vegeta '''(Legends Limited)'''/Super Vegetto <- Vegeta + Son Goku '''(Legends Limited)''' 
 |}
 
-== Types de personnages :==
+== Types de personnages ==
 Il existe différents types de personnages disponibles sur Dragon Ball Legends : Ultra, Sparking '''(dont les Legends Limited)''', Extreme, et Hero.
 Chaque personnage possède un attribut de couleurs et des classes par exemple : Saga des films, Ki Divin, Cyborg, Saiyan, etc...
 
-== Avantages des attributs :==
+== Avantages des attributs ==
 '''''Rouge :''''' fort contre Jaune, faible contre Bleu et Ténèbres
 ----
 '''''Jaune :''''' fort contre Violet, faible contre Rouge et Ténèbres
