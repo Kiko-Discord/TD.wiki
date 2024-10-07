@@ -1,4 +1,4 @@
-
+![](https://i.pinimg.com/originals/a1/d1/e2/a1d1e26b2271ff3ca10235a95372ab63.jpg)
 ***
 # Goku & Vegeta (Fusion) 
 
@@ -84,3 +84,5 @@ Les effets suivants s'activent :
 |Réduit de 3 secondes la durée de mise en attente des alliés. | Augmente de 3 secondes la durée de mise en attente de tous les ennemis. |Détruit l'ensemble des cartes de l'adversaire.|
 
 Source : [Site officiel de Dragon Ball Legends](https://dble.bn-ent.net/news/fr/character/3334/)
+
+![gb](https://i.pinimg.com/originals/a1/d1/e2/a1d1e26b2271ff3ca10235a95372ab63.jpg)
