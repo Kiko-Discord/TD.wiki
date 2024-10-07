@@ -1,3 +1,5 @@
+
+***
 # Goku & Vegeta (Fusion) 
 
 ![GVF](https://preview.redd.it/rating-a-ll-unit-every-day-until-weve-rated-them-all-yel-v0-c7mabej737ad1.jpg?width=640&crop=smart&auto=webp&s=e5baf11cb7d1b49eba6102fc6f80654e3b2b4229)
@@ -73,3 +75,10 @@ Les effets suivants s'activent :
 * Augmentation de la jauge de substitution de 60% (se déclenche une seule fois).
 * Réduction de 3 secondes de la durée de mise en attente (pendant 15 sec / impossible de cumuler).
 * Destruction de toutes les cartes d'art unique de l'ennemi.
+
+## Gogeta Super Saiyan Divin SS
+
+|Technique spéciale | Technique unique|
+|:-----------------:|:---------------:|
+| Augmente 50% les dégâts des techniques spéciales pendant 3 secondes. | Augmente de 20% les dégâts pendant 15 secondes.|
+|Réduit de 3 secondes la durée de mise en attente des alliés. | Augmente de 3 secondes la durée de mise en attente de tous les ennemis.|
