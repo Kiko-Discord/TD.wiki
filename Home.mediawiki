@@ -40,7 +40,7 @@ Une fois par an, le jeu fête son anniversaire, donc un ou plusieurs personnages
 
 == Types de personnages :==
 Il existe différents types de personnages disponibles sur Dragon Ball Legends : Ultra, Sparking '''(dont les Legends Limited)''', Extreme, et Hero.
-Chaque personnage possède un attribut de couleurs et des classes par exemple : Saga des films, Ki Divin, Cyborg, et Saiyan.
+Chaque personnage possède un attribut de couleurs et des classes par exemple : Saga des films, Ki Divin, Cyborg, Saiyan, etcs...
 
 == Avantages des attributs :==
 '''''Rouge :''''' fort contre Jaune, faible contre Bleu et Ténèbres
