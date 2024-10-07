@@ -81,4 +81,4 @@ Les effets suivants s'activent :
 |Technique spéciale | Technique unique| Capacité principale|
 |:-----------------:|:---------------:|:------------------:|
 | Augmente 50% les dégâts des techniques spéciales pendant 3 secondes. | Augmente de 20% les dégâts pendant 15 secondes. | Régénère la force de 20% et le Ki de 50.|
-|Réduit de 3 secondes la durée de mise en attente des alliés. | Augmente de 3 secondes la durée de mise en attente de tous les ennemis.||
+|Réduit de 3 secondes la durée de mise en attente des alliés. | Augmente de 3 secondes la durée de mise en attente de tous les ennemis. |Détruit l'ensemble des cartes de l'adversaire.|
